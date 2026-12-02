@@ -1,0 +1,23 @@
+# Repositório só com o firmware do TCC (ESP + STM32).
+# Todo o resto da pasta (documentos, fotos, versões antigas) fica fora.
+/*
+!/.gitignore
+!/README.md
+
+# ESP8266 (Arduino)
+!/arduino/
+/arduino/*
+!/arduino/esp_inversor_v9/
+!/arduino/esp_wifi_V1/
+
+# STM32 (STM32CubeIDE) - só o projeto mais recente
+!/STM/
+/STM/*
+!/STM/inversor_1/
+/STM/inversor_1/*
+!/STM/inversor_1/Inversor_Trifasico/
+
+# Saída de compilação do STM32CubeIDE
+Debug/
+Release/
+*.launch
